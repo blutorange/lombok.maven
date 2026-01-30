@@ -2,3 +2,4 @@ Example
 
   For a detailed example of how this plugin can be leveraged, please see the {{{../test-maven-lombok/index.html}sample project}} that demonstrates using the <lombok-maven-plugin>.
 
+  For an example how to use this plugin together with maven-javadoc-plugin to generate javadocs that include generated methods (e.g. constructor, getters, setters, builder), please see the {{{../test-maven-lombok-module-javadoc/index.html}sample project}} that demonstrates using the <lombok-maven-plugin> with <maven-javadoc-plugin>.
