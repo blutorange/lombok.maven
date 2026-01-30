@@ -37,5 +37,5 @@ jobs:
         run: |
           mvn -V -B release:prepare -DdryRun=true
           mvn -V -B release:clean
-          mvn -V -B release:prepare
-          mvn -V -B release:perform
+          mvn -V -B -DnvdApiDelay=12000 release:prepare
+          mvn -V -B -DnvdApiDelay=12000 release:perform

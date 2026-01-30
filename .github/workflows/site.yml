@@ -29,7 +29,7 @@ jobs:
           # Use Java LTS version
           java-version: 11
       - name: Build Plugin
-        run: mvn -V -B install
+        run: mvn -V -B -DnvdApiDelay=12000 install
       - name: Build Site
         run: mvn -V -B site site:stage
       - name: Configure Git User
